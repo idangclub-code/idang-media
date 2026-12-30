@@ -183,6 +183,12 @@
   (function(){
     [[819,'goods/coffin_blanket_room','coffin 블랭킷 · 실물'],[820,'goods/chef_blanket_room','hime chef 블랭킷 · 실물'],[822,'goods/usagi_rug_room','usagi 하트 러그 · 실물'],[824,'goods/twin_poster_room','twin coffin 패브릭 포스터 · 실물'],[825,'goods/usagi_poster_room','usagi 패브릭 포스터 · 실물']].forEach(function(a){var k='idx:'+a[0],o=REELS[k];if(o){o.v=[[a[1],a[2]]].concat(o.v);}else{REELS[k]={items:[['idang club goods','/shop_view/?idx='+a[0]]],v:[[a[1],a[2]]]};}});
   })();
+  /* 2026-12-30 히메셰프 셋업 (870·871·872) — @minami0910_1111 하라주쿠 팝업 릴스 */
+  (function(){
+    var HS=['hime chef setup','/shop_view/?idx=872'],HJ=['hime chef jacket','/shop_view/?idx=871'],HK=['hime chef skirt','/shop_view/?idx=870'];
+    var vM=['ugc/himechef872_minami','@minami0910_1111 · 하라주쿠 팝업',[HS,HJ,HK]];
+    [[872,[HS,HJ,HK]],[871,[HJ,HK,HS]],[870,[HK,HJ,HS]]].forEach(function(a){var k='idx:'+a[0],o=REELS[k];REELS[k]={items:a[1],v:[vM].concat(o&&o.v?o.v:[])};});
+  })();
   function key(){var m=location.search.match(/[?&]idx=(\d+)/);if(m&&REELS['idx:'+m[1]])return 'idx:'+m[1];var t=(document.title||'').split(' : ')[0].trim().toLowerCase().replace(/\s+/g,' ');return REELS[t]?t:null;}
   var bag='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 13H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>';
   function build(){
